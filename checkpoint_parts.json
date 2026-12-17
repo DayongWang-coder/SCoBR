@@ -1,0 +1,50 @@
+{
+  "weights/fixed/adapted_state.pt": {
+    "parts": [
+      "weights/fixed/adapted_state.pt.01.part",
+      "weights/fixed/adapted_state.pt.02.part",
+      "weights/fixed/adapted_state.pt.03.part",
+      "weights/fixed/adapted_state.pt.04.part",
+      "weights/fixed/adapted_state.pt.05.part",
+      "weights/fixed/adapted_state.pt.06.part"
+    ],
+    "sha256": "593ed55758c7571d963881cae1ddfe4cc7be12100637d029fb037c7262d2300e",
+    "bytes": 176224780
+  },
+  "weights/fold_1/adapted_state.pt": {
+    "parts": [
+      "weights/fold_1/adapted_state.pt.01.part",
+      "weights/fold_1/adapted_state.pt.02.part",
+      "weights/fold_1/adapted_state.pt.03.part",
+      "weights/fold_1/adapted_state.pt.04.part",
+      "weights/fold_1/adapted_state.pt.05.part",
+      "weights/fold_1/adapted_state.pt.06.part"
+    ],
+    "sha256": "1d48d125e1251ca208c08358049803e46c0f207c0f7f67a63e467987383cbeab",
+    "bytes": 176212620
+  },
+  "weights/fold_2/adapted_state.pt": {
+    "parts": [
+      "weights/fold_2/adapted_state.pt.01.part",
+      "weights/fold_2/adapted_state.pt.02.part",
+      "weights/fold_2/adapted_state.pt.03.part",
+      "weights/fold_2/adapted_state.pt.04.part",
+      "weights/fold_2/adapted_state.pt.05.part",
+      "weights/fold_2/adapted_state.pt.06.part"
+    ],
+    "sha256": "123efba9acb72b7cabf879fc034cf804a6a507b4e80b8ecbab522d3c9193074f",
+    "bytes": 176212620
+  },
+  "weights/fold_3/adapted_state.pt": {
+    "parts": [
+      "weights/fold_3/adapted_state.pt.01.part",
+      "weights/fold_3/adapted_state.pt.02.part",
+      "weights/fold_3/adapted_state.pt.03.part",
+      "weights/fold_3/adapted_state.pt.04.part",
+      "weights/fold_3/adapted_state.pt.05.part",
+      "weights/fold_3/adapted_state.pt.06.part"
+    ],
+    "sha256": "675d8f77ef8dee82233c6e8b4f93a166c20d1604925bd6f08eb3e6f33fb16154",
+    "bytes": 176212620
+  }
+}

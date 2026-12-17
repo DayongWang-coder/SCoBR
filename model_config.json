@@ -1,0 +1,29 @@
+{
+  "consensus_checkpoints": [
+    "original_state",
+    "adapted_state",
+    "replay_state",
+    "original_rgb",
+    "original_depth",
+    "adapted_rgb",
+    "adapted_depth"
+  ],
+  "repair_checkpoints": [
+    "conditional_head_1",
+    "conditional_head_2"
+  ],
+  "grading_groups": [
+    "log_01",
+    "log_02",
+    "log_03",
+    "log_04",
+    "log_05",
+    "log_06",
+    "log_07",
+    "log_08",
+    "log_09"
+  ],
+  "grading_seed": 42,
+  "detection_threshold": 0.5,
+  "grade_threshold": 0.5
+}
